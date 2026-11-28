@@ -537,12 +537,12 @@
       },
       {
         "source": "/documents/myresearch.pdf",
-        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=f961bfff75a9f629",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=91904e4cc701ade6",
         "type": 302
       },
       {
         "source": "/myresearch.pdf",
-        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=f961bfff75a9f629",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=91904e4cc701ade6",
         "type": 302
       }
     ],
