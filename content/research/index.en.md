@@ -8,7 +8,7 @@ math:
 ---
 > [**Curriculum Vitae (PDF)** :(fas fa-file-download):](/documents/CV_AntonioAnnaMele.pdf) &nbsp;|&nbsp; [**Google Scholar** :(fas fa-graduation-cap):](https://scholar.google.com/citations?user=IgnTVy4AAAAJ&hl=en) &nbsp;|&nbsp; [**arXiv**](https://arxiv.org/search/quant-ph?searchtype=author&query=Mele%2C+A+A) &nbsp;|&nbsp; [**ORCID** :(fab fa-orcid):](https://orcid.org/0000-0002-1009-7331)
 ---
-For a quick overview of my research, see my [**Research Statement (PDF)**](/documents/Research_Statement_Mele_Public.pdf) (written in October 2026).
+For an overview of my research, see my [**research statement**](/documents/Research_Statement_Mele_Public.pdf) (October 2026) or my [**research slides**](/myresearch.pdf) (November 2026).
 
 # Publications
 For a complete and continuously updated list, see my [Google Scholar profile](https://scholar.google.com/citations?user=IgnTVy4AAAAJ&hl=en).
@@ -27,6 +27,7 @@ For a complete and continuously updated list, see my [Google Scholar profile](ht
 - L. Bittel, F.A. Mele, J. Eisert, **A.A. Mele**. **[Energy-independent tomography of Gaussian states](https://arxiv.org/abs/2508.14979)**. arXiv:2508.14979 (2025).
 
 ## Additional publications
+- L. Lewis, **A.A. Mele**, R. de Wolf, J.R. McClean, A. Abbas. **[A provably efficient classical algorithm for simulating $\mathrm{OTOC}^{(1)}$ in 1D](https://arxiv.org/abs/2611.24640)**. arXiv:2611.24640 (2026).
 - L. Bittel, J. Eisert, W. Gong, **A.A. Mele**<sup>†</sup>, L. Schatzki. **[Adaptivity is all you need: Optimal stabilizer learning using just single-copy measurements](https://arxiv.org/abs/2610.02031)**. arXiv:2610.02031 (2026). *(† Authors listed alphabetically.)*
 - M. Yaghubi Rad, R. Puig, S. Hassanandani, L. Coffman, J. Eisert, C. Bravo-Prieto, **A.A. Mele**. **[Testing quantum Gaussianity with constant sample complexity](https://arxiv.org/abs/2609.40270)**. arXiv:2609.40270 (2026).
 - C. Bravo-Prieto, W. Gong, **A.A. Mele**<sup>†</sup>. **[Quantum memory advantage for quantum process tomography](https://arxiv.org/abs/2607.13476)**. arXiv:2607.13476 (2026). *(† Authors listed alphabetically.)*
@@ -51,8 +52,8 @@ For a complete and continuously updated list, see my [Google Scholar profile](ht
 # Talks
 Lecture notes and recordings from invited teaching are also collected on my [Teaching page](/teaching/).
 ## Invited seminars and lectures
-- [**Quantum Fest 2026**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), Harvard Quantum Initiative (12/2026) — invited research talk, *Learning and Computing with Quantum Systems*.
-- **Federico Tonielli Award ceremony**, Scuola Normale Superiore, Pisa (16/10/2026) — *Learning and computation in quantum systems*. [Slides](/documents/Tonielli_2026_quantum_learning.pdf)
+- [**Quantum Fest 2026**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), Harvard Quantum Initiative (12/2026) — invited research talk, *Learning and Computing with Quantum Systems*. [Slides (PDF)](/myresearch.pdf)
+- **Federico Tonielli Award ceremony**, Scuola Normale Superiore, Pisa (16/10/2026) — *Learning and computation in quantum systems*. [Slides (PDF)](/myresearch.pdf)
 - **Quantum Innovators 2026**, Institute for Quantum Computing, University of Waterloo (10/2026) — invited speaker at the [Quantum Innovators Theory Workshop](https://uwaterloo.ca/institute-for-quantum-computing/events/quantum-innovators-2026).
 - **EPFL Bernoulli Center** (05/2026) — *Quantum Learning Theory for Bosonic and Fermionic Systems*. [Program](https://bernoulli.epfl.ch/programs/intersection-of-quantum-learning-theory-quantum-sensing-and-quantum-verification/) · [Notes](/documents/EPFL_lecture.pdf) · [Video](https://mediaspace.epfl.ch/media/Tutorial+on+Learning+in+Bosonic+and+Fermionic+systems+-+Antonio+Mele/0_pqdhdnc5/31062)
 - **Caltech IQIM Seminar** (03/2026) — *Optimal learning of quantum channels in diamond distance*. [Slides](/documents/Slides_ChannelLearning.pdf)

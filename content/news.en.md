@@ -1,7 +1,13 @@
+---
+title: "News"
+date: 2026-10-06
+lastmod: 2026-11-28
+---
+
 ## Recent news
 
 #### December 2026
-- I was invited to speak at **Harvard** at [**Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3), where I’ll present ***Learning and Computing with Quantum Systems***.
+- I was invited to speak at **Harvard** at [**Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3), where I’ll present ***Learning and Computing with Quantum Systems***. [Slides (PDF)](/myresearch.pdf)
 
 #### November 2026
 - Our work [***Quantum memory advantage for quantum process tomography***](https://arxiv.org/abs/2607.13476), with Carlos Bravo-Prieto and Weiyuan Gong, has been **accepted for publication in *Nature Communications***.
@@ -11,7 +17,7 @@
 
 #### October 2026
 - I was invited to speak at the [**Quantum Innovators Theory Workshop 2026**](https://uwaterloo.ca/institute-for-quantum-computing/events/quantum-innovators-2026) at the Institute for Quantum Computing, University of Waterloo. IQC describes it as a five-day workshop it has offered since 2012, “bringing the most promising postdoctoral fellows in quantum information science and technology together” ([IQC program](https://uwaterloo.ca/institute-for-quantum-computing/events/quantum-innovators-2026)).
-- I received the [**Federico Tonielli Award**](https://isue.it/federico-tonielli-award-isue/) and gave a talk on ***Learning and computation in quantum systems*** at the award ceremony at the **Scuola Normale Superiore in Pisa** on 16 October 2026. [Slides](/documents/Tonielli_2026_quantum_learning.pdf)
+- I received the [**Federico Tonielli Award**](https://isue.it/federico-tonielli-award-isue/) and gave a talk on ***Learning and computation in quantum systems*** at the award ceremony at the **Scuola Normale Superiore in Pisa** on 16 October 2026. [Slides (PDF)](/myresearch.pdf)
 - I was selected by **Anthropic** for research support through its [**AI for Science Program**](https://www.anthropic.com/news/ai-for-science-program).
 - Our new work [***Adaptivity is all you need: Optimal stabilizer learning using just single-copy measurements***](https://arxiv.org/abs/2610.02031), with Lennart Bittel, Jens Eisert, Weiyuan Gong, and Louis Schatzki, is now available on arXiv.
 #### September 2026

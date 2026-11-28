@@ -9,17 +9,12 @@ math:
   enable: true
 ---
 
-[:(fas fa-file-download): **Curriculum Vitae (Click here for the PDF)**](/documents/CV_AntonioAnnaMele.pdf)
-
----
-
 I am a PhD student in the [Quantum Information group of Jens Eisert](https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-eisert/index.html) at Freie Universität Berlin, and a [2025 Google PhD Fellow in Quantum Computing](https://research.google/programs-and-events/phd-fellowship/), a programme that "recognizes outstanding graduate students doing exceptional and innovative research in areas relevant to computer science and related fields."
 
-Broadly, my research so far has been guided by the question: **In our quantum world, how far can we push learning and computation?** I explored this question across a broad range of systems central to physics and quantum computing, from qubits and noisy quantum circuits to bosonic and fermionic systems.
-
+Broadly, my research so far has been guided by the question: **In our quantum world, how far can we push learning and computation?**
 Looking ahead, I aim to advance **quantum algorithms, learning, and quantum error correction** and push quantum computing toward genuinely useful applications, particularly as increasingly capable **AI models enable previously unimaginable ways of doing research and accelerate the search for such applications**.
 
-{{< research-statement >}}
+{{< about-documents >}}
 
 For a full list of publications, see my [Google Scholar profile](https://scholar.google.com/citations?user=IgnTVy4AAAAJ&hl=en).
 

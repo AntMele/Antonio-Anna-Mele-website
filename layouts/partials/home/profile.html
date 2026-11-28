@@ -98,6 +98,7 @@
             {{- range sort $socialArr "Weight" -}}
                 {{- partial "plugin/social.html" . -}}
             {{- end -}}
+            <a class="home-cv-link" href="{{ "/documents/CV_AntonioAnnaMele.pdf" | relURL }}" aria-label="Curriculum vitae (PDF)" title="View my CV (PDF)"><span>CV</span><span class="home-cv-arrow" aria-hidden="true">&rarr;</span></a>
         </div>
     {{- end -}}
 

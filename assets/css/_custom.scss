@@ -91,6 +91,294 @@
   }
 }
 
+.content .about-documents {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr) minmax(0, 1fr);
+  margin: 1.25rem 0;
+  border: 1px solid #e6dfd9;
+  border-radius: 10px;
+  background: #fbf9f7;
+  box-shadow: 0 3px 12px rgba(35, 25, 20, 0.03);
+
+  .about-document {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 0.5rem 0.85rem;
+    text-decoration: none;
+
+    &:first-child {
+      border-radius: 9px 0 0 9px;
+    }
+
+    &:last-child {
+      border-radius: 0 9px 9px 0;
+    }
+
+    + .about-document::before {
+      content: "";
+      position: absolute;
+      top: 0.65rem;
+      bottom: 0.65rem;
+      left: 0;
+      width: 1px;
+      background: #eeebe8;
+      pointer-events: none;
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: rgba(197, 28, 16, 0.035);
+      box-shadow: inset 0 2px 0 $single-link-color;
+
+      .about-document-title,
+      .about-document-arrow {
+        color: $single-link-color;
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid $single-link-color;
+      outline-offset: 3px;
+    }
+  }
+
+  .about-document--cv {
+    row-gap: 0.35rem;
+  }
+
+  .about-document-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.4rem;
+  }
+
+  .about-document-title {
+    color: $single-link-color;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .about-document-format {
+    padding: 0.05rem 0.25rem;
+    border: 1px solid rgba(197, 28, 16, 0.17);
+    border-radius: 3px;
+    color: #9c4239;
+    font-size: 0.6rem;
+    line-height: 1.3;
+    letter-spacing: 0.05em;
+  }
+
+  .about-document-description {
+    margin: 0.2rem 0 0.2rem;
+    color: #62605d;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+
+  .about-document-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: auto;
+    color: #6d6863;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .about-document-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: 1.15rem;
+    height: 1.15rem;
+    border: 1px solid rgba(197, 28, 16, 0.09);
+    border-radius: 50%;
+    background: rgba(197, 28, 16, 0.035);
+    color: $single-link-color;
+    font-size: 0.875rem;
+    line-height: 1;
+  }
+
+  [theme=dark] & {
+    border-color: #51494a;
+    background: rgba(230, 200, 190, 0.05);
+
+    .about-document + .about-document::before {
+      background: #464348;
+    }
+
+    .about-document-title,
+    .about-document-format,
+    .about-document-arrow {
+      color: #f0a59c;
+    }
+
+    .about-document-format,
+    .about-document-arrow {
+      border-color: rgba(240, 165, 156, 0.2);
+    }
+
+    .about-document-arrow {
+      background: rgba(240, 165, 156, 0.06);
+    }
+
+    .about-document-description,
+    .about-document-footer {
+      color: #b1aab1;
+    }
+
+    .about-document:hover,
+    .about-document:focus-visible {
+      background: rgba(240, 165, 156, 0.07);
+      box-shadow: inset 0 2px 0 #f0a59c;
+
+      .about-document-title,
+      .about-document-arrow {
+        color: #f0a59c;
+      }
+    }
+
+    .about-document:focus-visible {
+      outline-color: #f0a59c;
+    }
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+
+    .about-document {
+      padding: 0.65rem 0.85rem;
+    }
+
+    .about-document:first-child {
+      border-radius: 9px 9px 0 0;
+    }
+
+    .about-document:last-child {
+      border-radius: 0 0 9px 9px;
+    }
+
+    .about-document + .about-document::before {
+      top: 0;
+      right: 0.85rem;
+      bottom: auto;
+      left: 0.85rem;
+      width: auto;
+      height: 1px;
+    }
+
+    .about-document--cv {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+
+      .about-document-footer {
+        margin-top: 0;
+      }
+    }
+  }
+}
+
+.home:not([posts]) .home-profile {
+  // Keep links above the interactive particle canvas without shifting the layout.
+  position: relative;
+  z-index: 1;
+  // Reserve the vertical space so the footer follows the fully typed profile.
+  transform: none;
+  padding-top: 12vh;
+
+  .home-title {
+    padding: 0.3rem 0.5rem 0.2rem;
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+
+  .home-subtitle {
+    padding: 0.35rem 0.75rem;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.5rem 0.3rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .home-cv-link {
+      margin-left: 0.2rem;
+    }
+  }
+
+  .home-disclaimer {
+    padding: 0.35rem 0.5rem;
+  }
+}
+
+.home .home-profile .links .home-cv-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  box-sizing: border-box;
+  min-height: 1.85rem;
+  padding: 0.25rem 0.5rem;
+  margin-left: 0.45rem;
+  border: 1.5px solid currentColor;
+  border-radius: 6px;
+  vertical-align: middle;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+
+  .home-cv-arrow {
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $single-link-color;
+    background: rgba(197, 28, 16, 0.04);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  [theme=dark] &:hover,
+  [theme=dark] &:focus-visible {
+    color: #f0a59c;
+    background: rgba(240, 165, 156, 0.07);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    transform: none;
+  }
+}
+
 canvas.backgroundsketch {
 	position: absolute;
 	top: 0;
@@ -102,6 +390,12 @@ canvas.backgroundsketch {
 	overflow: hidden;
 
 	z-index: -1;
+}
+
+// The homepage canvas also extends behind the footer.
+.footer {
+  position: relative;
+  z-index: 1;
 }
 
 #tsparticles {
