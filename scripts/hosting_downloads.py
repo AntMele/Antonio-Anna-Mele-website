@@ -49,6 +49,8 @@ def load_downloads(root=ROOT, refresh=False):
         if not data.startswith(b"%PDF-"):
             raise ValueError("Public document source must be a PDF.")
         expected_paths = {"/documents/" + name, "/documents/" + name.lower()}
+        if name == "myresearch.pdf":
+            expected_paths.add("/myresearch.pdf")
         if set(item["paths"]) != expected_paths or paths.intersection(expected_paths):
             raise ValueError("Invalid or duplicate public download paths.")
         paths.update(expected_paths)

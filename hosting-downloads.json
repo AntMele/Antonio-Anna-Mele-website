@@ -495,6 +495,16 @@
       "paths": [
         "/documents/problem11.pdf"
       ]
+    },
+    {
+      "source": "assets/documents/myresearch.pdf",
+      "asset": "myresearch.pdf",
+      "size": 12589106,
+      "sha256": "f961bfff75a9f62949b6d345f06ebd566bb76ad7c87cecba35aa05a9c7c0b452",
+      "paths": [
+        "/documents/myresearch.pdf",
+        "/myresearch.pdf"
+      ]
     }
   ]
 }

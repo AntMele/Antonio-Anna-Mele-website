@@ -90,7 +90,9 @@
       "documents/problem08.pdf",
       "documents/problem09.pdf",
       "documents/problem10.pdf",
-      "documents/problem11.pdf"
+      "documents/problem11.pdf",
+      "documents/myresearch.pdf",
+      "myresearch.pdf"
     ],
     "redirects": [
       {
@@ -531,6 +533,16 @@
       {
         "source": "/documents/problem11.pdf",
         "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/problem11.pdf?v=077066bd8c78e6b6",
+        "type": 302
+      },
+      {
+        "source": "/documents/myresearch.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=f961bfff75a9f629",
+        "type": 302
+      },
+      {
+        "source": "/myresearch.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/myresearch.pdf?v=f961bfff75a9f629",
         "type": 302
       }
     ],
