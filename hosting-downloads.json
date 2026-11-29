@@ -499,8 +499,8 @@
     {
       "source": "assets/documents/myresearch.pdf",
       "asset": "myresearch.pdf",
-      "size": 12593448,
-      "sha256": "1c9f4e5f84810a9e7a9e4e015628ce29404fe62d1661e3725f98a303dccc8108",
+      "size": 12599836,
+      "sha256": "91d8bc5838d9e0777a2c56d52cd34158782c7fb1495f5498487cd87d57b0ec57",
       "paths": [
         "/documents/myresearch.pdf",
         "/myresearch.pdf"
