@@ -7,7 +7,7 @@ lastmod: 2026-12-04
 ## Recent news
 
 #### December 2026
-- I was invited to speak at **Harvard** at [**Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3), where I’ll present ***Learning and Computing with Quantum Systems***. [Slides (PDF)](/myresearch.pdf)
+- I gave an invited talk on ***Learning and Computing with Quantum Systems*** at [**Harvard Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3). [Slides (PDF)](/myresearch.pdf)
 - Three of our papers will be presented across two talks at [**QIP 2027**](https://qipconference.org/2027/accepted-papers/) in Singapore!
   - **Gaussian state learning:** [***Energy-independent tomography of Gaussian states***](https://arxiv.org/abs/2508.14979) and [***When are bosonic Gaussian states classical to learn?***](https://arxiv.org/abs/2609.26705)
   - **Testing Gaussianity:** [***Testing quantum Gaussianity with constant sample complexity***](https://arxiv.org/abs/2609.40270).
@@ -33,11 +33,10 @@ lastmod: 2026-12-04
 - Our new work [***Strong unitary designs in optimal depth and space***](https://arxiv.org/abs/2608.13491), with Teodor Parella-Dilmé, Júlia Barberà-Rodríguez, and Salvatore F. E. Oliviero, is now available on arXiv.
 - I was invited to serve on the Program Committee of [**QIP 2027**](https://qipconference.org/2027/).
 #### July 2026
+- Our work [***A complete theory of the Clifford commutant***](https://quantum-journal.org/papers/q-2026-07-22-2171/), with Lennart Bittel, Jens Eisert, Lorenzo Leone, and Salvatore F. E. Oliviero, was published in ***Quantum*** on July 22.
 - Our new work [***Quantum memory advantage for quantum process tomography***](https://arxiv.org/abs/2607.13476), with Carlos Bravo-Prieto and Weiyuan Gong, is now available on arXiv.
 - I completed a summer research stay at [**Google Quantum AI**](https://quantumai.google/) in Los Angeles, working with [Jarrod McClean](https://scholar.google.com/citations?user=yVy2ZIwAAAAJ&hl=en).
 - I am honored to be invited to serve on the Programme Committee of [**QTML 2026**](https://qtml2026.nithecs.ac.za/committee).
-#### June 2026
-- Our work [***A complete theory of the Clifford commutant***](https://quantum-journal.org/papers/q-2026-07-22-2171/), with Lennart Bittel, Jens Eisert, Lorenzo Leone, and Salvatore F. E. Oliviero, was published in ***Quantum***.
 #### May 2026
 - I gave an invited tutorial on ***Quantum Learning Theory for Bosonic and Fermionic Systems*** at the [**EPFL Bernoulli Center**](https://bernoulli.epfl.ch/programs/intersection-of-quantum-learning-theory-quantum-sensing-and-quantum-verification/), as part of the program ***Intersection of Quantum Learning Theory, Quantum Sensing, and Quantum Verification***. [Video](https://mediaspace.epfl.ch/media/Tutorial%2Bon%2BLearning%2Bin%2BBosonic%2Band%2BFermionic%2Bsystems%2B-%2BAntonio%2BMele/0_pqdhdnc5) · [Notes](/documents/EPFL_lecture.pdf)
 #### April 2026
@@ -70,7 +69,7 @@ lastmod: 2026-12-04
 - I participated in the [**Clifford commutant and its applications**](https://www.quantum-randomness.com/clifford-workshop) workshop at the University of Cologne.
 - We posted two new preprints on quantum resource theories: [***Analyzing the free states of one quantum resource theory as resource states of another***](https://arxiv.org/abs/2507.11793) (with Andrew E. Deneris, Paolo Braccia, Pablo Bermejo, Nahuel L. Diaz, and Marco Cerezo) and [***A unified approach to quantum resource theories and a new class of free operations***](https://arxiv.org/abs/2507.10851) (with Nahuel L. Diaz, Pablo Bermejo, Paolo Braccia, Andrew E. Deneris, Martin Larocca, and Marco Cerezo).
 #### June 2025
-- I presented our work ***Effect of noise in typical quantum circuits*** at the [**Understanding Quantum Machine Learning**](https://www.ggi.infn.it/showevent.pl?id=523) workshop at the Galileo Galilei Institute in Florence. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
+- I presented our work ***Effect of noise in typical quantum circuits*** at the [**Understanding Quantum Machine Learning**](https://www.ggi.infn.it/single-event.php?id=523) workshop at the Galileo Galilei Institute in Florence. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
 - Our work [***Real classical shadows***](https://doi.org/10.1088/1751-8121/addfc2), with Maxwell West, Martin Larocca, and Marco Cerezo, was published in ***Journal of Physics A: Mathematical and Theoretical***.
 - Our new work [***Characterizing quantum resourcefulness via group-Fourier decompositions***](https://arxiv.org/abs/2506.19696), with Pablo Bermejo, Paolo Braccia, Nahuel L. Diaz, Andrew E. Deneris, Martin Larocca, and Marco Cerezo, became available on arXiv.
 #### May 2025

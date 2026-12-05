@@ -11,7 +11,7 @@ math:
 For an overview of my research, see my [**research statement**](/documents/Research_Statement_Mele_Public.pdf) (October 2026) or my [**research slides**](/myresearch.pdf) (November 2026).
 
 # Publications
-For a complete and continuously updated list, see my [Google Scholar profile](https://scholar.google.com/citations?user=IgnTVy4AAAAJ&hl=en).
+Download my [publication list (PDF)](/documents/publications.pdf) or see my [Google Scholar profile](https://scholar.google.com/citations?user=IgnTVy4AAAAJ&hl=en).
 ## Selected publications
 - **A.A. Mele**, L. Bittel. **[Optimal learning of quantum channels in diamond distance](https://www.nature.com/articles/s41567-026-03499-7)**. *Nature Physics* (2026). [arXiv](https://arxiv.org/abs/2512.10214)
 - **A.A. Mele**, A. Angrisani, S. Ghosh, S. Khatri, J. Eisert, D.S. França, Y. Quek. **[Noise-induced shallow circuits and the absence of barren plateaus](https://www.nature.com/articles/s41567-026-03245-z)**. *Nature Physics* **22**, 751–756 (2026). [arXiv](https://arxiv.org/abs/2403.13927)
@@ -64,7 +64,7 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 - **AIMS, Cape Town** (10/2025) — invited four-hour tutorial on *Haar Integration Tools in Quantum Information* at *The Theory of Quantum Learning Algorithms*. [Program](https://aims-quantum-learning-and-testing.github.io/)
 - **Los Alamos National Laboratory** (09/2025) — *A complete theory of the Clifford commutant*.
 - **QMATH, University of Copenhagen** (08/2025) — invited lecturer on *Representation Theory in Quantum Information Science* (six blackboard lectures). [Masterclass](https://qmath.ku.dk/events/conferences/representation-theory-in-quantum-information-science/) · [Notes](/documents/QMATH_Basics_of_Representation_Theory_Mele.pdf)
-- **Galileo Galilei Institute, Florence** (07/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
+- **Galileo Galilei Institute, Florence** (06/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
 - **Perimeter Institute for Theoretical Physics** (05/2025) — *Learning and testing quantum states of fermionic systems*. [Slides](/documents/LearningFermions.pdf)
 - **Higgs Centre for Theoretical Physics, Edinburgh** (05/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
 - **Scuola Normale Superiore, Pisa** (04/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)

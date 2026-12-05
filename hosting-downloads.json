@@ -505,6 +505,15 @@
         "/documents/myresearch.pdf",
         "/myresearch.pdf"
       ]
+    },
+    {
+      "source": "assets/documents/publications.pdf",
+      "asset": "publications.pdf",
+      "paths": [
+        "/documents/publications.pdf"
+      ],
+      "size": 121767,
+      "sha256": "a7251b8a27ad77617f31c3479c9e4683c85bfa11dbf9770b0a8b7650a5d0256f"
     }
   ]
 }
