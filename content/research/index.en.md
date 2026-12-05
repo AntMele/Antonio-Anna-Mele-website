@@ -30,7 +30,7 @@ For a complete and continuously updated list, see my [Google Scholar profile](ht
 - L. Lewis, **A.A. Mele**, R. de Wolf, J.R. McClean, A. Abbas. **[A provably efficient classical algorithm for simulating $\mathrm{OTOC}^{(1)}$ in 1D](https://arxiv.org/abs/2611.24640)**. arXiv:2611.24640 (2026).
 - L. Bittel, J. Eisert, W. Gong, **A.A. Mele**<sup>†</sup>, L. Schatzki. **[Adaptivity is all you need: Optimal stabilizer learning using just single-copy measurements](https://arxiv.org/abs/2610.02031)**. arXiv:2610.02031 (2026). *(† Authors listed alphabetically.)*
 - M. Yaghubi Rad, R. Puig, S. Hassanandani, L. Coffman, J. Eisert, C. Bravo-Prieto, **A.A. Mele**. **[Testing quantum Gaussianity with constant sample complexity](https://arxiv.org/abs/2609.40270)**. arXiv:2609.40270 (2026).
-- C. Bravo-Prieto, W. Gong, **A.A. Mele**<sup>†</sup>. **[Quantum memory advantage for quantum process tomography](https://arxiv.org/abs/2607.13476)**. arXiv:2607.13476 (2026). *(† Authors listed alphabetically.)*
+- C. Bravo-Prieto, W. Gong, **A.A. Mele**<sup>†</sup>. **[Quantum memory advantage for quantum process tomography](https://arxiv.org/abs/2607.13476)**. *Nature Communications* (accepted). arXiv:2607.13476 (2026). *(† Authors listed alphabetically.)*
 - D. Miller, K. Levi, L. Postler, A. Steiner, L. Bittel, G.A.L. White, Y. Tang, E.J. Kuehnke, **A.A. Mele**, et al. **[Experimental measurement and a physical interpretation of quantum shadow enumerators](https://doi.org/10.1103/8h3b-brg1)**. *Physical Review Research* **8**, 023318 (2026). **Editors' Suggestion**. [arXiv](https://arxiv.org/abs/2408.16914)
 - A.E. Deneris, P. Braccia, P. Bermejo, N.L. Diaz, **A.A. Mele**, M. Cerezo. **[Analyzing the free states of one quantum resource theory as resource states of another](https://doi.org/10.1002/qute.202500702)**. *Advanced Quantum Technologies* **9**, e00702 (2026).
 - M. Fanizza, V. Iyer, J. Lee, **A.A. Mele**<sup>†</sup>, F.A. Mele. **[Efficient learning of bosonic Gaussian unitaries](https://arxiv.org/abs/2510.05531)**. arXiv:2510.05531 (2025). *(† Authors listed alphabetically.)*
@@ -52,6 +52,7 @@ For a complete and continuously updated list, see my [Google Scholar profile](ht
 # Talks
 Lecture notes and recordings from invited teaching are also collected on my [Teaching page](/teaching/).
 ## Invited seminars and lectures
+- **Institute for Mathematical Sciences, National University of Singapore** (02–03/2027) — invited lecturer on quantum learning at the [Spring School on The Mathematics of Quantum Information and Learning](https://ims.nus.edu.sg/events/springschmathq/).
 - [**Quantum Fest 2026**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), Harvard Quantum Initiative (12/2026) — invited research talk, *Learning and Computing with Quantum Systems*. [Slides (PDF)](/myresearch.pdf)
 - **Federico Tonielli Award ceremony**, Scuola Normale Superiore, Pisa (16/10/2026) — *Learning and computation in quantum systems*. [Slides (PDF)](/myresearch.pdf)
 - **Quantum Innovators 2026**, Institute for Quantum Computing, University of Waterloo (10/2026) — invited speaker at the [Quantum Innovators Theory Workshop](https://uwaterloo.ca/institute-for-quantum-computing/events/quantum-innovators-2026).
@@ -72,6 +73,9 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 - **BraQIIIT Lab, IIIT-Delhi** (04/2024) — *Noise-induced shallow circuits and the absence of barren plateaus*. [Flyer](https://braqiiit.github.io/images/Antonio%20Talk%20Flyer.pdf)
 ## Selected conference contributions
 *Selected conference presentations of work I coauthored.*
+- [**QIP 2027**](https://qipconference.org/2027/accepted-papers/) — *Optimal Practical Algorithms, Fundamental Limits, and Quantum-to-Classical Transition for Gaussian State Learning* (accepted talk).
+  - Coauthored papers: [***Energy-independent tomography of Gaussian states***](https://arxiv.org/abs/2508.14979) and [***When are bosonic Gaussian states classical to learn?***](https://arxiv.org/abs/2609.26705)
+- [**QIP 2027**](https://qipconference.org/2027/accepted-papers/) — [***Testing quantum Gaussianity with constant sample complexity***](https://arxiv.org/abs/2609.40270) (accepted for a joint talk).
 - **QIP 2026** — *Efficient Learning Algorithms for Structured Bosonic and Fermionic Unitary Operators*. [arXiv](https://arxiv.org/abs/2510.05531)
 - **QIP 2026** — *A complete theory of the Clifford commutant and its applications*. [Paper](https://quantum-journal.org/papers/q-2026-07-22-2171/)
 - **QTML 2025** — *Pauli Propagation: A Computational Framework for Simulating Quantum Systems*.
@@ -90,7 +94,7 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 - **DPG 2021** — *Exploiting symmetry in variational quantum machine learning*. [Slides](/documents/DPG_Symmetry.pdf)
 ---
 # Academic service
-- **Program Committees:** [QIP 2025](https://qipconference.org/2025/), [QTML 2025](https://qtml2025.cqt.sg/), and [QCTiP 2026](https://qctipconf.github.io/), [QTML 2026](https://qtml2026.nithecs.ac.za/), [QIP 2027](https://qipconference.org/2027/).
+- **Program Committees:** [QIP 2025](https://qipconference.org/2025/), [QTML 2025](https://qtml2025.cqt.sg/), [QCTiP 2026](https://qctipconf.github.io/), [QTML 2026](https://qtml2026.nithecs.ac.za/), [QIP 2027](https://qipconference.org/2027/), and [QCTiP 2027](https://2027.qctip.com/).
 - **Refereeing:** referee for QIP, TQC, QTML, and QCTiP over multiple years, as well as for journals in quantum information and physics.
 ---
 📬 If you'd like to discuss research, feel free to reach out: [antoniomele.p@gmail.com](mailto:antoniomele.p@gmail.com).

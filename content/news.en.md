@@ -1,13 +1,16 @@
 ---
 title: "News"
 date: 2026-10-06
-lastmod: 2026-11-28
+lastmod: 2026-12-04
 ---
 
 ## Recent news
 
 #### December 2026
 - I was invited to speak at **Harvard** at [**Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3), where I’ll present ***Learning and Computing with Quantum Systems***. [Slides (PDF)](/myresearch.pdf)
+- Three of our papers will be presented across two talks at [**QIP 2027**](https://qipconference.org/2027/accepted-papers/) in Singapore!
+  - **Gaussian state learning:** [***Energy-independent tomography of Gaussian states***](https://arxiv.org/abs/2508.14979) and [***When are bosonic Gaussian states classical to learn?***](https://arxiv.org/abs/2609.26705)
+  - **Testing Gaussianity:** [***Testing quantum Gaussianity with constant sample complexity***](https://arxiv.org/abs/2609.40270).
 
 #### November 2026
 - Our work [***Quantum memory advantage for quantum process tomography***](https://arxiv.org/abs/2607.13476), with Carlos Bravo-Prieto and Weiyuan Gong, has been **accepted for publication in *Nature Communications***.

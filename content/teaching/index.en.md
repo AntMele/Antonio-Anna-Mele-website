@@ -13,6 +13,10 @@ Here I collect lecture notes, recordings, and other materials from courses and i
 
 ---
 
+## Upcoming lectures
+**National University of Singapore · February–March 2027 · Invited lectures**<br>
+I’ll give a lecture series on quantum learning at the [Spring School on The Mathematics of Quantum Information and Learning](https://ims.nus.edu.sg/events/springschmathq/), hosted by the Institute for Mathematical Sciences at the National University of Singapore.
+
 ## Quantum Learning Theory for Bosonic and Fermionic Systems
 **EPFL Bernoulli Center · May 2026 · Invited tutorial**  
 Invited tutorial at the program [*Intersection of Quantum Learning Theory, Quantum Sensing, and Quantum Verification*](https://bernoulli.epfl.ch/programs/intersection-of-quantum-learning-theory-quantum-sensing-and-quantum-verification/), covering recent approaches to learning structured bosonic and fermionic quantum systems.  
