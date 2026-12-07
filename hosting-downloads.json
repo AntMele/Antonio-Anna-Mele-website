@@ -514,6 +514,56 @@
       ],
       "size": 121767,
       "sha256": "a7251b8a27ad77617f31c3479c9e4683c85bfa11dbf9770b0a8b7650a5d0256f"
+    },
+    {
+      "source": "assets/documents/AQIS_Noise_2024.pdf",
+      "asset": "AQIS_Noise_2024.pdf",
+      "size": 10818000,
+      "sha256": "ffbca441cacbe98c706bb93ddc07bfb87c537d75d702509905d7785fb0ea815b",
+      "paths": [
+        "/documents/AQIS_Noise_2024.pdf",
+        "/documents/aqis_noise_2024.pdf"
+      ]
+    },
+    {
+      "source": "assets/documents/Clifford_LANL_2025.pdf",
+      "asset": "Clifford_LANL_2025.pdf",
+      "size": 7389984,
+      "sha256": "4374b6391511fe62cf9f52754a7db46d7d69396bf976ca9276bd0662bffefa13",
+      "paths": [
+        "/documents/Clifford_LANL_2025.pdf",
+        "/documents/clifford_lanl_2025.pdf"
+      ]
+    },
+    {
+      "source": "assets/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf",
+      "asset": "Noisy_Circuits_Florence_Edinburgh_2025.pdf",
+      "size": 12316611,
+      "sha256": "fb2a332297b974231eb21c060bd28e26ac0cb5775cb628fa5053b4f3a2383ede",
+      "paths": [
+        "/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf",
+        "/documents/noisy_circuits_florence_edinburgh_2025.pdf"
+      ]
+    },
+    {
+      "source": "assets/documents/Perimeter_Fermions_2025.pdf",
+      "asset": "Perimeter_Fermions_2025.pdf",
+      "size": 6033951,
+      "sha256": "623121a595cd17ac62e69b77d6d031933da3028c33832b2a74d114e6ea913857",
+      "paths": [
+        "/documents/Perimeter_Fermions_2025.pdf",
+        "/documents/perimeter_fermions_2025.pdf"
+      ]
+    },
+    {
+      "source": "assets/documents/QTML_Mele_AntonioAnna_static.pdf",
+      "asset": "QTML_Mele_AntonioAnna_static.pdf",
+      "size": 1936390,
+      "sha256": "ba67c452052f87f35a74824d9d05ef81262ed1cd62a8ef4b2a73ef15728d8b90",
+      "paths": [
+        "/documents/QTML_Mele_AntonioAnna_static.pdf",
+        "/documents/qtml_mele_antonioanna_static.pdf"
+      ]
     }
   ]
 }

@@ -93,7 +93,17 @@
       "documents/problem11.pdf",
       "documents/myresearch.pdf",
       "myresearch.pdf",
-      "documents/publications.pdf"
+      "documents/publications.pdf",
+      "documents/AQIS_Noise_2024.pdf",
+      "documents/aqis_noise_2024.pdf",
+      "documents/Clifford_LANL_2025.pdf",
+      "documents/clifford_lanl_2025.pdf",
+      "documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf",
+      "documents/noisy_circuits_florence_edinburgh_2025.pdf",
+      "documents/Perimeter_Fermions_2025.pdf",
+      "documents/perimeter_fermions_2025.pdf",
+      "documents/QTML_Mele_AntonioAnna_static.pdf",
+      "documents/qtml_mele_antonioanna_static.pdf"
     ],
     "redirects": [
       {
@@ -549,6 +559,56 @@
       {
         "source": "/documents/publications.pdf",
         "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/publications.pdf?v=a7251b8a27ad7761",
+        "type": 302
+      },
+      {
+        "source": "/documents/AQIS_Noise_2024.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/AQIS_Noise_2024.pdf?v=ffbca441cacbe98c",
+        "type": 302
+      },
+      {
+        "source": "/documents/aqis_noise_2024.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/AQIS_Noise_2024.pdf?v=ffbca441cacbe98c",
+        "type": 302
+      },
+      {
+        "source": "/documents/Clifford_LANL_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Clifford_LANL_2025.pdf?v=4374b6391511fe62",
+        "type": 302
+      },
+      {
+        "source": "/documents/clifford_lanl_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Clifford_LANL_2025.pdf?v=4374b6391511fe62",
+        "type": 302
+      },
+      {
+        "source": "/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf?v=fb2a332297b97423",
+        "type": 302
+      },
+      {
+        "source": "/documents/noisy_circuits_florence_edinburgh_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf?v=fb2a332297b97423",
+        "type": 302
+      },
+      {
+        "source": "/documents/Perimeter_Fermions_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Perimeter_Fermions_2025.pdf?v=623121a595cd17ac",
+        "type": 302
+      },
+      {
+        "source": "/documents/perimeter_fermions_2025.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/Perimeter_Fermions_2025.pdf?v=623121a595cd17ac",
+        "type": 302
+      },
+      {
+        "source": "/documents/QTML_Mele_AntonioAnna_static.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/QTML_Mele_AntonioAnna_static.pdf?v=ba67c452052f87f3",
+        "type": 302
+      },
+      {
+        "source": "/documents/qtml_mele_antonioanna_static.pdf",
+        "destination": "https://antmele.github.io/Antonio-Anna-Mele-website/documents/QTML_Mele_AntonioAnna_static.pdf?v=ba67c452052f87f3",
         "type": 302
       }
     ],
