@@ -62,10 +62,10 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 - **Harvard Quantum Seminar** (02/2026) — *Optimal learning of quantum channels in diamond distance*. [Slides](/documents/Slides_ChannelLearning.pdf)
 - **QISCA Winter School** (01/2026) — invited lecture on *Learning $t$-doped Fermionic and Bosonic Gaussian States*. [Course](https://harris-junseo-lee.github.io/bosonic-learning-theory-winter26/) · [Notes](https://harris-junseo-lee.github.io/assets/pdf/BLT/Lecture3_Antonio.pdf) · [Video](https://youtu.be/tjAtRf_cpvM)
 - **AIMS, Cape Town** (10/2025) — invited four-hour tutorial on *Haar Integration Tools in Quantum Information* at *The Theory of Quantum Learning Algorithms*. [Program](https://aims-quantum-learning-and-testing.github.io/)
-- **Los Alamos National Laboratory** (09/2025) — *A complete theory of the Clifford commutant*.
+- **Los Alamos National Laboratory** (10/2025) — *A complete theory of the Clifford commutant*. [Slides](/documents/Clifford_LANL_2025.pdf)
 - **QMATH, University of Copenhagen** (08/2025) — invited lecturer on *Representation Theory in Quantum Information Science* (six blackboard lectures). [Masterclass](https://qmath.ku.dk/events/conferences/representation-theory-in-quantum-information-science/) · [Notes](/documents/QMATH_Basics_of_Representation_Theory_Mele.pdf)
-- **Galileo Galilei Institute, Florence** (06/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
-- **Perimeter Institute for Theoretical Physics** (05/2025) — *Learning and testing quantum states of fermionic systems*. [Slides](/documents/LearningFermions.pdf)
+- **Galileo Galilei Institute, Florence** (06/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Noisy_Circuits_Florence_Edinburgh_2025.pdf)
+- **Perimeter Institute for Theoretical Physics** (05/2025) — *Learning and testing quantum states of fermionic systems*. [Slides](/documents/Perimeter_Fermions_2025.pdf)
 - **Higgs Centre for Theoretical Physics, Edinburgh** (05/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
 - **Scuola Normale Superiore, Pisa** (04/2025) — *Effect of noise in typical quantum circuits*. [Slides](/documents/Effectofnoiseontypicalcircuits.pdf)
 - **Quantinuum** (11/2024) — *Learning and testing possibly magical fermionic states*.
@@ -87,9 +87,9 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 - **TQC 2024** — *Learning quantum states of continuous-variable systems*. [Video](https://www.youtube.com/watch?v=hGG4mIHl6e0&t=837s)
 - **TQC 2024** — *Noise-induced shallow circuits and the absence of barren plateaus*. [Video](https://www.youtube.com/watch?v=F1VMYeWC8O8) · [Slides](/documents/TQC_talk_noise.pdf)
 - **AQIS 2024** — *Learning quantum states of continuous-variable systems*.
-- **AQIS 2024** — *Learning and testing possibly magical fermions*.
-- **AQIS 2024** — *Noise-induced shallow circuits and the absence of barren plateaus*. [Slides](/documents/TQC_talk_noise.pdf)
-- **QTML 2022** — *Avoiding barren plateaus via transferability of smooth solutions in Hamiltonian variational ansatz* (extended talk). [Slides](/documents/QTML_Mele_AntonioAnna.pdf)
+- **AQIS 2024** — *Learning and testing possibly magical fermions*. [QIP slides](/documents/LearningFermions.pdf)
+- **AQIS 2024** — *Noise-induced shallow circuits and the absence of barren plateaus*. [Slides](/documents/AQIS_Noise_2024.pdf)
+- **QTML 2022** — *Avoiding barren plateaus via transferability of smooth solutions in Hamiltonian variational ansatz* (extended talk). [Slides](/documents/QTML_Mele_AntonioAnna_static.pdf)
 - **DPG 2022** — *Avoiding barren plateaus via transferability of smooth solutions in Hamiltonian variational ansatz*. [Slides](/documents/DPG_AvodingBP.pdf)
 - **DPG 2021** — *Exploiting symmetry in variational quantum machine learning*. [Slides](/documents/DPG_Symmetry.pdf)
 ---
