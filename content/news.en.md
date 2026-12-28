@@ -7,8 +7,8 @@ lastmod: 2026-12-28
 ## Recent news
 
 #### December 2026
-- Our new work [***Approximate quantum Fourier transform with linear gate complexity***](https://arxiv.org/abs/2612.35432), with Jens Eisert and Lennart Bittel, is now available on arXiv! We show that the quantum Fourier transform on $n$ qubits can be approximated using just $O(n)$ gates, which is asymptotically optimal. (See also the [related submission on Hexagon](https://hexagonmath.org/2612.05861v2) for a construction that achieves optimal depth without adaptive measurements.)
-- Our new work [***Efficient Quantum Spherical Harmonic Transform***](https://arxiv.org/abs/2612.29388), with Aram W. Harrow, Vishnu Iyer, Siddhartha Jain, Louis Schatzki, and Alexander Schmidhuber, is now available on arXiv! We develop an efficient quantum algorithm for a fundamental transform in physics.
+- Our new work [***Approximate quantum Fourier transform with linear gate complexity***](https://arxiv.org/abs/2612.35432), with Jens Eisert and Lennart Bittel, is now available on arXiv ([related submission on Hexagon](https://hexagonmath.org/2612.05861v2)).
+- Our new work [***Efficient Quantum Spherical Harmonic Transform***](https://arxiv.org/abs/2612.29388), with Aram W. Harrow, Vishnu Iyer, Siddhartha Jain, Louis Schatzki, and Alexander Schmidhuber, is now available on arXiv.
 - I gave an invited talk on ***Learning and Computing with Quantum Systems*** at [**Harvard Quantum Fest**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), hosted by the **Harvard Quantum Initiative** (December 2–3). [Slides (PDF)](/myresearch.pdf)
 - Three of our papers will be presented across two talks at [**QIP 2027**](https://qipconference.org/2027/accepted-papers/) in Singapore!
   - **Gaussian state learning:** [***Energy-independent tomography of Gaussian states***](https://arxiv.org/abs/2508.14979) and [***When are bosonic Gaussian states classical to learn?***](https://arxiv.org/abs/2609.26705)
