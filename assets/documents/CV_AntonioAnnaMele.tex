@@ -36,7 +36,7 @@
 % --------------------------------------
 \newcounter{pub}
 \setcounter{pub}{1} % <-- total number of publications listed
-\newcommand{\cvpubitem}[1]{\cvitem{\thepub.}{#1}\addtocounter{pub}{1}}
+\newcommand{\cvpubitem}[1]{\cvitem[0.12em]{\thepub.}{#1}\addtocounter{pub}{1}}
 
 \newcommand{\sel}{$\ast$\,}
 % --------------------------------------
@@ -106,7 +106,8 @@
 %----------------------------------------------------------------------------------------
 \section{\textbf{Research Positions}}
 
-\cvitem{Summer 2026}{\textbf{Graduate Student Researcher}, Google Quantum AI, Los Angeles, CA, USA. \emph{Mentor:} Jarrod McClean.}
+\cvitem[0pt]{Summer 2026}{\textbf{Graduate Student Researcher}, Google Quantum AI, Los Angeles, CA, USA. \emph{Mentor:} Jarrod McClean.}
+\cvitem{\small\textls[-20]{Since Nov 2026}}{\emph{Appointment extended} to continue research remotely from Berlin, Germany.}
 
 \cvitem{Summer 2024}{\textbf{Graduate Student Researcher}, Los Alamos National Laboratory, NM, USA. \emph{Mentor:} Marco Cerezo.}
 
@@ -134,6 +135,10 @@
 \cvpubitem{\sel F.~A.~Mele, \textbf{A.~A.~Mele}, L.~Bittel, J.~Eisert, V.~Giovannetti, L.~Lami, L.~Leone, S.~F.~E.~Oliviero.
 \emph{Learning quantum states of continuous-variable systems}.
 \href{https://doi.org/10.1038/s41567-025-03086-2}{\textit{Nature Physics} 21, 2002--2008 (2025)}.}
+
+\cvpubitem{\sel \textbf{A.~A.~Mele}, J.~Eisert, L.~Bittel.
+\emph{Approximate quantum Fourier transform with linear gate complexity}.
+\href{https://arxiv.org/abs/2612.35432}{arXiv:2612.35432} (2026).}
 
 \cvpubitem{\sel \textbf{A.~A.~Mele}$^{*}$, F.~A.~Mele$^{*}$, J.~R.~McClean, T.~E.~O'Brien.
 \emph{Towards verifiable quantum advantage with random circuits: Observables that survive concentration}.
@@ -175,6 +180,11 @@
 \href{https://arxiv.org/abs/2508.14979}{arXiv:2508.14979} (2025).}
 
 % ===== Additional publications (newest first) =====
+
+\cvpubitem{A.~W.~Harrow, V.~Iyer, S.~Jain, \textbf{A.~A.~Mele}$^{\dagger}$, L.~Schatzki, A.~Schmidhuber.
+\emph{Efficient Quantum Spherical Harmonic Transform}.
+\href{https://arxiv.org/abs/2612.29388}{arXiv:2612.29388} (2026).
+{\small\textit{($\dagger$ Authors listed alphabetically.)}}}
 
 \cvpubitem{L.~Lewis, \textbf{A.~A.~Mele}, R.~de~Wolf, J.~R.~McClean, A.~Abbas.
 \emph{A provably efficient classical algorithm for simulating \(\mathrm{OTOC}^{(1)}\) in 1D}.
@@ -261,7 +271,7 @@
 %----------------------------------------------------------------------------------------
 \section{\textbf{Teaching \& Invited Lectures}}
 
-\cvitem{02--03/2027}{
+\cvitem{\small 1--5 Mar 2027}{
 \textbf{Invited Lecturer (upcoming)}, Spring School on
 \href{https://ims.nus.edu.sg/events/springschmathq/}{\emph{The Mathematics of Quantum Information and Learning}},
 Institute for Mathematical Sciences, National University of Singapore.

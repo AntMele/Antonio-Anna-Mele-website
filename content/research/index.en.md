@@ -16,6 +16,7 @@ Download my [publication list (PDF)](/documents/publications.pdf) or see my [Goo
 - **A.A. Mele**, L. Bittel. **[Optimal learning of quantum channels in diamond distance](https://www.nature.com/articles/s41567-026-03499-7)**. *Nature Physics* (2026). [arXiv](https://arxiv.org/abs/2512.10214)
 - **A.A. Mele**, A. Angrisani, S. Ghosh, S. Khatri, J. Eisert, D.S. França, Y. Quek. **[Noise-induced shallow circuits and the absence of barren plateaus](https://www.nature.com/articles/s41567-026-03245-z)**. *Nature Physics* **22**, 751–756 (2026). [arXiv](https://arxiv.org/abs/2403.13927)
 - F.A. Mele, **A.A. Mele**, L. Bittel, J. Eisert, V. Giovannetti, L. Lami, L. Leone, S.F.E. Oliviero. **[Learning quantum states of continuous-variable systems](https://www.nature.com/articles/s41567-025-03086-2)**. *Nature Physics* **21**, 2002–2008 (2025). [arXiv](https://arxiv.org/abs/2405.01431)
+- **A.A. Mele**, J. Eisert, L. Bittel. **[Approximate quantum Fourier transform with linear gate complexity](https://arxiv.org/abs/2612.35432)**. arXiv:2612.35432 (2026).
 - **A.A. Mele**<sup>&#42;</sup>, F.A. Mele<sup>&#42;</sup>, J.R. McClean, T.E. O'Brien. **[Towards verifiable quantum advantage with random circuits: Observables that survive concentration](https://arxiv.org/abs/2609.37890)**. arXiv:2609.37890 (2026). *(<sup>&#42;</sup> Equal contributors.)*
 - **A.A. Mele**, Y. Herasymenko. **[Efficient learning of quantum states prepared with few fermionic non-Gaussian gates](https://doi.org/10.1103/PRXQuantum.6.010319)**. *PRX Quantum* **6**, 010319 (2025). [arXiv](https://arxiv.org/abs/2402.18665)
 - **A.A. Mele**. **[Introduction to Haar measure tools in quantum information: A beginner's tutorial](https://quantum-journal.org/papers/q-2024-05-08-1340/)**. *Quantum* **8**, 1340 (2024).
@@ -27,6 +28,7 @@ Download my [publication list (PDF)](/documents/publications.pdf) or see my [Goo
 - L. Bittel, F.A. Mele, J. Eisert, **A.A. Mele**. **[Energy-independent tomography of Gaussian states](https://arxiv.org/abs/2508.14979)**. arXiv:2508.14979 (2025).
 
 ## Additional publications
+- A.W. Harrow, V. Iyer, S. Jain, **A.A. Mele**<sup>†</sup>, L. Schatzki, A. Schmidhuber. **[Efficient Quantum Spherical Harmonic Transform](https://arxiv.org/abs/2612.29388)**. arXiv:2612.29388 (2026). *(† Authors listed alphabetically.)*
 - L. Lewis, **A.A. Mele**, R. de Wolf, J.R. McClean, A. Abbas. **[A provably efficient classical algorithm for simulating $\mathrm{OTOC}^{(1)}$ in 1D](https://arxiv.org/abs/2611.24640)**. arXiv:2611.24640 (2026).
 - L. Bittel, J. Eisert, W. Gong, **A.A. Mele**<sup>†</sup>, L. Schatzki. **[Adaptivity is all you need: Optimal stabilizer learning using just single-copy measurements](https://arxiv.org/abs/2610.02031)**. arXiv:2610.02031 (2026). *(† Authors listed alphabetically.)*
 - M. Yaghubi Rad, R. Puig, S. Hassanandani, L. Coffman, J. Eisert, C. Bravo-Prieto, **A.A. Mele**. **[Testing quantum Gaussianity with constant sample complexity](https://arxiv.org/abs/2609.40270)**. arXiv:2609.40270 (2026).
@@ -46,13 +48,14 @@ Download my [publication list (PDF)](/documents/publications.pdf) or see my [Goo
 - **A.A. Mele**, G.B. Mbeng, G.E. Santoro, M. Collura, P. Torta. **[Avoiding barren plateaus via transferability of smooth solutions in Hamiltonian variational ansatz](https://doi.org/10.1103/PhysRevA.106.L060401)**. *Physical Review A* **106**, L060401 (2022). [arXiv](https://arxiv.org/abs/2206.01982)
 ---
 # Research experience
-- **Google Quantum AI**, Summer Researcher, Los Angeles, CA, USA, 2026. Mentor: [Jarrod McClean](https://scholar.google.com/citations?user=yVy2ZIwAAAAJ&hl=en).
+- **Google Quantum AI**, Summer Researcher, Los Angeles, CA, USA, 2026. Mentor: [Jarrod McClean](https://scholar.google.com/citations?user=yVy2ZIwAAAAJ&hl=en).<br>
+  *Appointment extended* to continue research remotely from Berlin (Nov. 2026–present).
 - **Los Alamos National Laboratory**, Summer Researcher, New Mexico, USA, 2024. Mentor: [Marco Cerezo](https://scholar.google.com/citations?user=dSDasm8AAAAJ&hl=en).
 ---
 # Talks
 Lecture notes and recordings from invited teaching are also collected on my [Teaching page](/teaching/).
 ## Invited seminars and lectures
-- **Institute for Mathematical Sciences, National University of Singapore** (02–03/2027) — invited lecturer on quantum learning at the [Spring School on The Mathematics of Quantum Information and Learning](https://ims.nus.edu.sg/events/springschmathq/).
+- **Institute for Mathematical Sciences, National University of Singapore** (March 1–5, 2027) — invited lecturer on quantum learning at the [Spring School on The Mathematics of Quantum Information and Learning](https://ims.nus.edu.sg/events/springschmathq/).
 - [**Quantum Fest 2026**](https://quantum.harvard.edu/event/quantum-fest-2026?occ_id=0), Harvard Quantum Initiative (12/2026) — invited research talk, *Learning and Computing with Quantum Systems*. [Slides (PDF)](/myresearch.pdf)
 - **Federico Tonielli Award ceremony**, Scuola Normale Superiore, Pisa (16/10/2026) — *Learning and computation in quantum systems*. [Slides (PDF)](/myresearch.pdf)
 - **Quantum Innovators 2026**, Institute for Quantum Computing, University of Waterloo (10/2026) — invited speaker at the [Quantum Innovators Theory Workshop](https://uwaterloo.ca/institute-for-quantum-computing/events/quantum-innovators-2026).
@@ -95,6 +98,6 @@ Lecture notes and recordings from invited teaching are also collected on my [Tea
 ---
 # Academic service
 - **Program Committees:** [QIP 2025](https://qipconference.org/2025/), [QTML 2025](https://qtml2025.cqt.sg/), [QCTiP 2026](https://qctipconf.github.io/), [QTML 2026](https://qtml2026.nithecs.ac.za/), [QIP 2027](https://qipconference.org/2027/), and [QCTiP 2027](https://2027.qctip.com/).
-- **Refereeing:** referee for QIP, TQC, QTML, and QCTiP over multiple years, as well as for journals in quantum information and physics.
+- **Refereeing:** Referee for physics journals, including [*Nature Physics*](https://orcid.org/0000-0002-1009-7331).
 ---
 📬 If you'd like to discuss research, feel free to reach out: [antoniomele.p@gmail.com](mailto:antoniomele.p@gmail.com).
